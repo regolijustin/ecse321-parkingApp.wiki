@@ -9,7 +9,7 @@
 | Name  | GitHub | Major | Year
 | ------------- | ------------- | ------------- | ------------- |
 | Caroline Kouri  | @kookouri  | Chemical Engineering | U3 |
-| name  | user  | major | year |
+| Romain Teyssier  | @rom618  | Computer Engineering | U2 |
 | name  | user  | major | year |
 | name  | user  | major | year |
 | name  | user  | major | year |
