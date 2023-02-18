@@ -1,5 +1,3 @@
-# Domain Model
-
 ## UML Class diagram
 
 **insert diagram here**
