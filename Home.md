@@ -4,7 +4,7 @@
 ## Project Overview
 
 
-## The team
+## Meet the Team
 
 | Name  | GitHub | Major | Year
 | ------------- | ------------- | ------------- | ------------- |
