@@ -1,5 +1,3 @@
-# Project Requirements
-
 ## Functional Requirements:
 
 
